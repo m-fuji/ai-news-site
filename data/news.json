@@ -1,49 +1,12 @@
 {
-  "updated_at": "2026/12/14 18:56 (JST)",
+  "updated_at": "2026/12/16 00:59 (JST)",
   "total_count": 65,
   "articles": [
     {
-      "id": "f8ca7985c780",
-      "title": "AIエージェントを悪用してマルウェアを実行させる攻撃が拡散中、わずか44分間で345件のGitHubリポジトリが改ざんされる",
-      "title_ja": "AIエージェントを悪用してマルウェアを実行させる攻撃が拡散中、わずか44分間で345件のGitHubリポジトリが改ざんされる",
-      "url": "https://gigazine.net/news/20261214-ai-hulud/",
-      "source": "GIGAZINE (AI)",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "✨ Gemini・Google AI",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "AIコーディングツールが読み込む設定ファイルを改ざんし、マルウェアを実行させる攻撃「AI Hulud」がセキュリティ企業のAIRによって報告されました",
-        "Claude CodeやGemini CLI、Cursor、Visual Studio Codeが標的となっており、2026年12月10日の報告時点で約385件のGitHubリポジトリに悪意のあるファイルが仕込まれています"
-      ],
-      "published_at": "2026-12-14T18:30:00+09:00",
-      "published_display": "2026/12/14 18:30"
-    },
-    {
-      "id": "52d5996f04d1",
-      "title": "Geminiの「Gem」が廃止へ　知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】",
-      "title_ja": "Geminiの「Gem」が廃止へ　知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html",
-      "source": "ITmedia AI+",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "✨ Gemini・Google AI",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "現業部門の従業員が、AIで自部署の仕組みを作れるようにするには、どうすればよいのか",
-        "「Gem」から「スキル」への移行にどう備えるか",
-        "こうした疑問に答える資料の無料提供を、AIworkerが始めた"
-      ],
-      "published_at": "2026-12-14T17:30:00+09:00",
-      "published_display": "2026/12/14 17:30"
-    },
-    {
-      "id": "8e38f0f9a65c",
-      "title": "OpenAI元CTOの企業がベースモデル「Inkling 2 Mini Base」を公開、ファインチューニング前の基盤モデルで独自の学習技術を試せる",
-      "title_ja": "OpenAI元CTOの企業がベースモデル「Inkling 2 Mini Base」を公開、ファインチューニング前の基盤モデルで独自の学習技術を試せる",
-      "url": "https://gigazine.net/news/20261214-inkling-2-mini-base/",
+      "id": "33f13cd4a8c9",
+      "title": "AIを使ってノンアルコール飲料を本物のお酒の味に近づける試み",
+      "title_ja": "AIを使ってノンアルコール飲料を本物のお酒の味に近づける試み",
+      "url": "https://gigazine.net/news/20261215-alcohol-free-drinks-ai-taste-like-real/",
       "source": "GIGAZINE (AI)",
       "source_lang": "ja",
       "is_foreign": false,
@@ -51,10 +14,1027 @@
       "partner_tags": [],
       "is_partner_related": false,
       "summary_bullets": [
-        "OpenAIの元CTOであるミラ・ムラティ氏が設立したAI企業のThinking Machines Labが、ベースモデル(基盤モデル)「Inkling 2 Mini Base」を現地時間の2026年12月11日に公開しました"
+        "近年は健康に気をつかってお酒ではなくノンアルコール飲料を選ぶ人が増えています",
+        "しかし「ノンアルコール飲料はどうしても味に違和感がある」と感じている人もいるはず",
+        "ベルギーの研究チームは、AIを用いてノンアルコール飲料で「本物のお酒らしい味わい」を再現しようと試みています"
       ],
-      "published_at": "2026-12-14T17:03:00+09:00",
-      "published_display": "2026/12/14 17:03"
+      "published_at": "2026-12-15T19:00:00+09:00",
+      "published_display": "2026/12/15 19:00"
+    },
+    {
+      "id": "fafcb9a23c62",
+      "title": "「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
+      "title_ja": "「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/",
+      "source": "ITmedia AI+",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "DeepSeekは、AIモデル「DeepSeek-V4",
+        "1-Flash」の新バージョン「DeepSeek-V4",
+        "1-Flash-1214」のウェイトを商用利用可能な「MITライセンス」で公開した"
+      ],
+      "published_at": "2026-12-15T17:04:30+09:00",
+      "published_display": "2026/12/15 17:04"
+    },
+    {
+      "id": "863bd2fc49d9",
+      "title": "NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？",
+      "title_ja": "NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html",
+      "source": "ITmedia AI+",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "NECは「全員AIの部署」で働くAI社員が200体を超えたと発表した",
+        "AI社員の“働きぶり”を監督する仕組みも開発",
+        "こうした社内事例で培った技術や知見をパッケージ化し、外販を目指す"
+      ],
+      "published_at": "2026-12-15T17:00:00+09:00",
+      "published_display": "2026/12/15 17:00"
+    },
+    {
+      "id": "87cee0ca1019",
+      "title": "任天堂は公式オンラインストアのニンテンドーeShopで配信される粗悪なゲームを排除するためガイドラインを更新",
+      "title_ja": "任天堂は公式オンラインストアのニンテンドーeShopで配信される粗悪なゲームを排除するためガイドラインを更新",
+      "url": "https://gigazine.net/news/20261215-nintendo-update-eshop-guidelines-ban-copycat/",
+      "source": "GIGAZINE (AI)",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "任天堂は、AIを駆使して開発された粗悪なゲームや、購入したアセットをほとんど加工することなくそのまま流用してゲームを販売する「アセット・フリップ」をオンラインストアから排除するため、本格的な対策を講じ始めたと報じられています"
+      ],
+      "published_at": "2026-12-15T16:20:00+09:00",
+      "published_display": "2026/12/15 16:20"
+    },
+    {
+      "id": "485424003416",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "title_ja": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "TechCrunch AI",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U",
+        "export control laws"
+      ],
+      "published_at": "2026-12-15T15:11:14+00:00",
+      "published_display": "2026/12/16 00:11"
+    },
+    {
+      "id": "0b0235c891a8",
+      "title": "「今後10年以内にAIが全人類を殺す確率は10％を超えるのか？」という疑問にAnthropicのダリオ・アモデイCEOが回答",
+      "title_ja": "「今後10年以内にAIが全人類を殺す確率は10％を超えるのか？」という疑問にAnthropicのダリオ・アモデイCEOが回答",
+      "url": "https://gigazine.net/news/20261215-anthropic-ceo-dario-amodei-interview/",
+      "source": "GIGAZINE (AI)",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "Anthropicのダリオ・アモデイCEOが、CBS Newsの看板番組である「60 Minutes」に出演しインタビューに応じました",
+        "インタビューの中でアモデイCEOは、「今後10年以内にAIが全人類を殺す確率」や「従来のテクノロジー業界がAIに対して抱いている誤解」などについて語っています"
+      ],
+      "published_at": "2026-12-15T15:00:00+09:00",
+      "published_display": "2026/12/15 15:00"
+    },
+    {
+      "id": "e5adf6f7d7aa",
+      "title": "How scientists really use AI, according to new data",
+      "title_ja": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI Blog",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "✨ Gemini・Google AI",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy",
+        "AI in Science: Early insights"
+      ],
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "published_display": "2026/12/16 00:00"
+    },
+    {
+      "id": "571c6666711d",
+      "title": "性的搾取や虐待・感情的依存・強迫的な利用など「AIによる10個の子どもへのリスクおよび害」を国連の科学パネルが特定",
+      "title_ja": "性的搾取や虐待・感情的依存・強迫的な利用など「AIによる10個の子どもへのリスクおよび害」を国連の科学パネルが特定",
+      "url": "https://gigazine.net/news/20261215-un-ai-harming-childrens-rights-safety/",
+      "source": "GIGAZINE (AI)",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "国連の「AIに関する独立国際科学パネル」が2026年12月14日、「The Impact of AI on Children’s Rights and Safety(AIが子どもの権利と安全に及ぼす影響)」と題したレポートを公開しました",
+        "研究者らはレポートの中で、AIが子どもの権利と安全を脅かしていると警告しています"
+      ],
+      "published_at": "2026-12-15T14:10:00+09:00",
+      "published_display": "2026/12/15 14:10"
+    },
+    {
+      "id": "e24d3bece5dc",
+      "title": "動画生成AI「Kling 4.5 Preview」で作った“日本風アニメ”に驚き　「カメラワークやばい」「AIアニメもここまで来たか」",
+      "title_ja": "動画生成AI「Kling 4.5 Preview」で作った“日本風アニメ”に驚き　「カメラワークやばい」「AIアニメもここまで来たか」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004038/",
+      "source": "ITmedia AI+",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🎨 画像・動画・マルチモーダル",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "各作品では、ダイナミックなカメラワークと大胆で疾走感のある動き、日本風バトルアニメのテンポ感などが再現され、キャラの崩れも少ないことなどが注目され、その表現力に驚きの声が出ている"
+      ],
+      "published_at": "2026-12-15T14:02:52+09:00",
+      "published_display": "2026/12/15 14:02"
+    },
+    {
+      "id": "55ed5729209a",
+      "title": "3 things we learned from 60 million AI interactions",
+      "title_ja": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google AI Blog",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "✨ Gemini・Google AI",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "Text \"AI & Economy ATLAS v2",
+        "0 2026\" over a wireframe globe shape",
+        "At the top right is the Google G"
+      ],
+      "published_at": "2026-12-15T14:00:00+00:00",
+      "published_display": "2026/12/15 23:00"
+    },
+    {
+      "id": "2feddac28b2c",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "title_ja": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch AI",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "🛠️ 活用ツール・エージェント",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "The Y Combinator-backed startup says it has 1 million users and a $7",
+        "5 million annual run rate"
+      ],
+      "published_at": "2026-12-15T14:00:00+00:00",
+      "published_display": "2026/12/15 23:00"
+    },
+    {
+      "id": "4d1bb3fe3877",
+      "title": "Sakana AI、エージェントハーネス「Sakana Code」　オープンソースで公開、先着でクレジット10ドル分も無料提供",
+      "title_ja": "Sakana AI、エージェントハーネス「Sakana Code」　オープンソースで公開、先着でクレジット10ドル分も無料提供",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/",
+      "source": "ITmedia AI+",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🛠️ 活用ツール・エージェント",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "Sakana AIは、オープンソースのコーディングエージェント「Sakana Code」を発表した"
+      ],
+      "published_at": "2026-12-15T13:43:58+09:00",
+      "published_display": "2026/12/15 13:43"
+    },
+    {
+      "id": "42bdf69d8c06",
+      "title": "連続した会話で動作する新しい「Geminiエージェント」登場、音声で会話できるGemini Liveもリアルタイムでエージェントがタスクを処理できるアップデートを提供開始",
+      "title_ja": "連続した会話で動作する新しい「Geminiエージェント」登場、音声で会話できるGemini Liveもリアルタイムでエージェントがタスクを処理できるアップデートを提供開始",
+      "url": "https://gigazine.net/news/20261215-gemini-agent/",
+      "source": "GIGAZINE (AI)",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "✨ Gemini・Google AI",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "GoogleがAIモデル・Geminiとの継続的な会話を通じてタスクを完了させる「Geminiエージェント」を無料でグローバル展開することを発表しました"
+      ],
+      "published_at": "2026-12-15T13:25:00+09:00",
+      "published_display": "2026/12/15 13:25"
+    },
+    {
+      "id": "c0bb2b743e7d",
+      "title": "蓄積された2D図面をAIで3Dモデル化",
+      "title_ja": "蓄積された2D図面をAIで3Dモデル化",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news020.html",
+      "source": "ITmedia AI+",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "丸紅情報システムズは、AI自動3Dデータ変換サービス「theia」のサブスクリプション販売を開始すると発表した",
+        "AIが2D図面の投影図や寸法を自動認識し、最短1時間で製造に活用できる3Dモデルを生成する",
+        "STEP形式に加え、各種パラメトリック3D CADのネイティブファイル形式でのデータ取得にも対応する"
+      ],
+      "published_at": "2026-12-15T13:00:00+09:00",
+      "published_display": "2026/12/15 13:00"
+    },
+    {
+      "id": "60f14c23568b",
+      "title": "「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法",
+      "title_ja": "「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news031.html",
+      "source": "ITmedia AI+",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🛠️ 活用ツール・エージェント",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "テックタッチは、AIエージェントが業務画面を通じてシステムを操作する「Techtouch UI Agent」を発表した",
+        "APIがないWebシステムでも改修不要で入力から添付までを自動実行できる"
+      ],
+      "published_at": "2026-12-15T12:45:00+09:00",
+      "published_display": "2026/12/15 12:45"
+    },
+    {
+      "id": "26fc2fbb7e42",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "title_ja": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "TechCrunch AI",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "🛠️ 活用ツール・エージェント",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues"
+      ],
+      "published_at": "2026-12-15T12:41:58+00:00",
+      "published_display": "2026/12/15 21:41"
+    },
+    {
+      "id": "8375cf9e1fed",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "title_ja": "Claude now lets you create widgets on iOS and Android",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "source": "TechCrunch AI",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store"
+      ],
+      "published_at": "2026-12-15T12:24:20+00:00",
+      "published_display": "2026/12/15 21:24"
+    },
+    {
+      "id": "2642a673b58a",
+      "title": "CPUだけで文字起こしできるAIモデル「Kanaria v1.0」を東大発ベンチャーのParakeetが公開したので使ってみた",
+      "title_ja": "CPUだけで文字起こしできるAIモデル「Kanaria v1.0」を東大発ベンチャーのParakeetが公開したので使ってみた",
+      "url": "https://gigazine.net/news/20261215-parakeet-kanaria-asr-transcribe/",
+      "source": "GIGAZINE (AI)",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "東京大学発のベンチャー企業であるParakeetが文字起こしAI「Kanaria v1",
+        "比較的小型なモデルで、高性能GPUを搭載していないPCでもCPUだけで高速な文字起こしが可能です"
+      ],
+      "published_at": "2026-12-15T12:22:00+09:00",
+      "published_display": "2026/12/15 12:22"
+    },
+    {
+      "id": "a50119e1c3c2",
+      "title": "倒産は過去最多の水準　「街の不動産屋」をAIはどう変えるのか",
+      "title_ja": "倒産は過去最多の水準　「街の不動産屋」をAIはどう変えるのか",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004034/",
+      "source": "ITmedia AI+",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "アナログな不動産業界にも、AI活用による生産性向上の波が来つつある",
+        "アナログだったからこそ、ハイテクの活用は業界の生産性を飛躍的に向上させる可能性もある",
+        "アナログな不動産業界のフシギとAIをテーマに、その可能性をひも解く"
+      ],
+      "published_at": "2026-12-15T12:00:00+09:00",
+      "published_display": "2026/12/15 12:00"
+    },
+    {
+      "id": "e6837469f90b",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "title_ja": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "source": "TechCrunch AI",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power"
+      ],
+      "published_at": "2026-12-15T12:00:00+00:00",
+      "published_display": "2026/12/15 21:00"
+    },
+    {
+      "id": "564efd237b13",
+      "title": "MetaがAIの学習に書籍を使うため一時的に世界中のスキャナーを買い占めていたことが明らかに",
+      "title_ja": "MetaがAIの学習に書籍を使うため一時的に世界中のスキャナーを買い占めていたことが明らかに",
+      "url": "https://gigazine.net/news/20261215-meta-book-scanning/",
+      "source": "GIGAZINE (AI)",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "AI企業がAIのトレーニングのために海賊版書籍をダウンロードしたことで提訴されたり、数百万冊の紙の本を裁断してスキャンした上で原本を廃棄していたことで批判を集めたりしています",
+        "そんな中、MetaがAIトレーニング用の書籍スキャンのためにスキャナーを買いまくっていたことが社内記録から判明しました"
+      ],
+      "published_at": "2026-12-15T11:57:00+09:00",
+      "published_display": "2026/12/15 11:57"
+    },
+    {
+      "id": "5b35b518ffd4",
+      "title": "OpenAIが音声でPCをリアルタイムに操作できるAI機能「Skydive」を発表、従来より最大26倍の応答速度を実現",
+      "title_ja": "OpenAIが音声でPCをリアルタイムに操作できるAI機能「Skydive」を発表、従来より最大26倍の応答速度を実現",
+      "url": "https://gigazine.net/news/20261215-openai-skydive/",
+      "source": "GIGAZINE (AI)",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "OpenAIは2026年12月14日、音声やテキストで指示するだけでPCをリアルタイムに操作できるChatGPTの新機能「Skydive」を発表しました",
+        "従来のコンピューター操作機能と比較して最大26倍の応答速度を実現しており、ユーザーはAIと同じ画面を見ながら共同で作業を進めることができます",
+        "一方で、ChatGPTやCodexの利用枠を大量に消費するという難点もあります"
+      ],
+      "published_at": "2026-12-15T11:45:00+09:00",
+      "published_display": "2026/12/15 11:45"
+    },
+    {
+      "id": "85f3211cd9b1",
+      "title": "Claudeで「自分用スマホウィジェット」すぐ作れる　iPhone、Android対応",
+      "title_ja": "Claudeで「自分用スマホウィジェット」すぐ作れる　iPhone、Android対応",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004035/",
+      "source": "ITmedia AI+",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "Claudeを使えば、ユーザー個々のニーズに応じたウィジェットを素早く作成可能だ"
+      ],
+      "published_at": "2026-12-15T11:42:40+09:00",
+      "published_display": "2026/12/15 11:42"
+    },
+    {
+      "id": "404fc0b83963",
+      "title": "Google、Gmailなどへの他社AIのアクセスを規制　指定の接続方法を義務化",
+      "title_ja": "Google、Gmailなどへの他社AIのアクセスを規制　指定の接続方法を義務化",
+      "url": "https://japan.cnet.com/article/35256400/",
+      "source": "はてなブックマーク (AI人気)",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "現在、ChatGPTやClaudeにはGmailやGoogleドライブなどとの連携機能が備わっている",
+        "米Anthropicの公式マーケットプレイスには、既にGoogleが開発した新ルールに沿う接続方式のGmailやGoogleドライブのコネクタが掲載されている",
+        "Google公式の接続窓口を経由する必要 例えば、AIに「昨日、取引先から届いたメールを探し"
+      ],
+      "published_at": "2026-12-15T11:38:56+00:00",
+      "published_display": "2026/12/15 20:38"
+    },
+    {
+      "id": "3dc297e5f2e8",
+      "title": "「AI攻撃エージェント、ゲームに気を取られて攻撃が遅れる 妨害実験で足止め効果」夢中になる様子がサマーウォーズみたいだと話題に",
+      "title_ja": "「AI攻撃エージェント、ゲームに気を取られて攻撃が遅れる 妨害実験で足止め効果」夢中になる様子がサマーウォーズみたいだと話題に",
+      "url": "https://togetter.com/li/2784026",
+      "source": "はてなブックマーク (AI人気)",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🛠️ 活用ツール・エージェント",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "AIがハッキングを中断して「テトリス」に没頭 ゲームによる攻撃妨害実験の結果 - CNET Japan セキュリティ企業Tracebitは、AIモデルにAWSアカウントへの攻撃テストを行わせた際、環境内に「テトリス」などのゲームを仕掛けることで、AIの攻撃活動を大幅に妨害・遅延できるとの実験結果を発表… 10 users CNET Japan tane"
+      ],
+      "published_at": "2026-12-15T10:12:31+00:00",
+      "published_display": "2026/12/15 19:12"
+    },
+    {
+      "id": "13fd512b10bb",
+      "title": "国民・玉木氏、フロンティアAIは「人間の手に負えない」　核物質と同様の国際管理を提唱",
+      "title_ja": "国民・玉木氏、フロンティアAIは「人間の手に負えない」　核物質と同様の国際管理を提唱",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004048/",
+      "source": "はてなブックマーク (AI人気)",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🛠️ 活用ツール・エージェント",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "国民民主党の玉木雄一郎代表は12月15日の記者会見で、フロンティアAI（最先端の人工知能）の急速な進化に伴う人類への脅威を巡り、核物質と同様に国家管理、国際管理の枠組みを構築する必要性を訴えた",
+        "「開発自体のペースをコントロールしないと、もう人間の手に負えなくなっている」と述べ、党が近く取りまとめる安全"
+      ],
+      "published_at": "2026-12-15T09:59:12+00:00",
+      "published_display": "2026/12/15 18:59"
+    },
+    {
+      "id": "8a444f1d7488",
+      "title": "アクセンチュア、AIが迫る破壊と原点回帰 - 日経クロステック",
+      "title_ja": "アクセンチュア、AIが迫る破壊と原点回帰 - 日経クロステック",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NWTkzQ1BNOFo5SEJrRm1Fa3A2ZU1TVkY4WTMtY3JzejhRXzNoRWRYMWR2c3FWR3dDeFVkN3l1Z2FyQ2hMNktYV2hXYkd1SVE2eHYtd0x3Yk1SNGQ3aTVZ?oc=5",
+      "source": "パートナー動向 (Accenture / Deloitte / NRI)",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🏢 パートナー・クラウド動向",
+      "partner_tags": [
+        "Accenture"
+      ],
+      "is_partner_related": true,
+      "summary_bullets": [
+        "アクセンチュア、AIが迫る破壊と原点回帰 日経クロステック"
+      ],
+      "published_at": "2026-12-15T09:54:21+00:00",
+      "published_display": "2026/12/15 18:54"
+    },
+    {
+      "id": "642572d6b9db",
+      "title": "NRI、生成AI「Claude」正規代理店に 全社導入を支援 - 日本経済新聞",
+      "title_ja": "NRI、生成AI「Claude」正規代理店に 全社導入を支援 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9maDVKZ1dLUTQyeDEtNzItUVhVWndLX3hqbHFMMzZpZlhrS05iQWdyRWZBbV9IRU0tVzFSNkx0azlWTkREYVdjOFpzcVdJYnh1Z3JLUy0taTh6SE5oR3VCMnhTLWJ1aml6NFNKTw?oc=5",
+      "source": "パートナー動向 (Accenture / Deloitte / NRI)",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🏢 パートナー・クラウド動向",
+      "partner_tags": [
+        "NRI"
+      ],
+      "is_partner_related": true,
+      "summary_bullets": [
+        "NRI、生成AI「Claude」正規代理店に 全社導入を支援 日本経済新聞"
+      ],
+      "published_at": "2026-12-15T09:36:52+00:00",
+      "published_display": "2026/12/15 18:36"
+    },
+    {
+      "id": "84f86c7ef64c",
+      "title": "Googleは、AIを悪用したサイバー攻撃や情報流出にどう立ち向かうか、Google Cloud・小田健太郎氏が特別講演＜イプロスAI 2027 冬・1/28・聴講無料＞ - PR TIMES",
+      "title_ja": "Googleは、AIを悪用したサイバー攻撃や情報流出にどう立ち向かうか、Google Cloud・小田健太郎氏が特別講演＜イプロスAI 2027 冬・1/28・聴講無料＞ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PVzBfNWZESVJDN3NiMjhGbGNHemlmTEVLaFlNMk1PRkRqS2t3elBWTGIzLWliUHozUElEeEhCYkdiV3g5cms1WG1FMUpfYXZzcXBLUDltYjhTcVlwTWp2N3dHWDhERTNEWnc?oc=5",
+      "source": "Google Cloud & Vertex AI ニュース",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🏢 パートナー・クラウド動向",
+      "partner_tags": [
+        "Google Cloud"
+      ],
+      "is_partner_related": true,
+      "summary_bullets": [
+        "Googleは、AIを悪用したサイバー攻撃や情報流出にどう立ち向かうか、Google Cloud・小田健太郎氏が特別講演＜イプロスAI 2027 冬・1/28・聴講無料＞ PR TIMES"
+      ],
+      "published_at": "2026-12-15T09:10:01+00:00",
+      "published_display": "2026/12/15 18:10"
+    },
+    {
+      "id": "eece549cd808",
+      "title": "MetaがAI学習のため本を大量購入し破壊、極秘プロジェクトの実態が訴訟で明らかに",
+      "title_ja": "MetaがAI学習のため本を大量購入し破壊、極秘プロジェクトの実態が訴訟で明らかに",
+      "url": "https://japan.cnet.com/article/35256377/",
+      "source": "はてなブックマーク (AI人気)",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "Metaは、AIモデルの学習用に紙の本を大量に購入したことを認めた",
+        "米著作権法上のフェアユース（公正利用）に当たるとして、本をスキャンしてAIに学習させ、著者にも出版社にもAI学習の使用料を支払っていない",
+        "スキャンの際には本の背を切り落とし、ページをばらばらにするという"
+      ],
+      "published_at": "2026-12-15T08:35:44+00:00",
+      "published_display": "2026/12/15 17:35"
+    },
+    {
+      "id": "64ec9e653ed5",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "title_ja": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "MIT Technology Review (AI)",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "🎨 画像・動画・マルチモーダル",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough",
+        "No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person",
+        "Each job has to be practiced on the robot’s own body"
+      ],
+      "published_at": "2026-12-15T08:24:23+00:00",
+      "published_display": "2026/12/15 17:24"
+    },
+    {
+      "id": "05e4b3963f32",
+      "title": "企業の73％がAIプロジェクトを停止・縮小　「成果不足」以外の理由とは？",
+      "title_ja": "企業の73％がAIプロジェクトを停止・縮小　「成果不足」以外の理由とは？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news029.html",
+      "source": "ITmedia エンタープライズ",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🏢 パートナー・クラウド動向",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "ある調査によると、アジア太平洋地域では、73％の企業がAIの取り組みを一時停止や延期、縮小、中止した経験を持つという",
+        "最大の理由は、「AIが成果を出せないこと」ではなかった"
+      ],
+      "published_at": "2026-12-15T08:00:00+09:00",
+      "published_display": "2026/12/15 08:00"
+    },
+    {
+      "id": "ba6b7331e2ce",
+      "title": "Software Factoryから考えるAI-Nativeな開発組織のつくり方",
+      "title_ja": "Software Factoryから考えるAI-Nativeな開発組織のつくり方",
+      "url": "https://speakerdeck.com/yukukotani/software-factory-and-ai-native-org",
+      "source": "はてなブックマーク (AI人気)",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🛠️ 活用ツール・エージェント",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "https://findy",
+        "com/event/414728/"
+      ],
+      "published_at": "2026-12-15T07:27:37+00:00",
+      "published_display": "2026/12/15 16:27"
+    },
+    {
+      "id": "b0ee02d39d04",
+      "title": "人間には普通に読めるのにAIが読み取ると意味不明な文字列になるフォント「Sans AI」が登場",
+      "title_ja": "人間には普通に読めるのにAIが読み取ると意味不明な文字列になるフォント「Sans AI」が登場",
+      "url": "https://gigazine.net/news/20261215-sans-ai/",
+      "source": "はてなブックマーク (AI人気)",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🛠️ 活用ツール・エージェント",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "オーストラリアのRMIT大学が、人間には普通の文章として読める一方でAIによるテキストの自動収集を妨げるフォント「Sans AI」を公開しました",
+        "著作物が無断でAIの学習に利用されるのを防ぐことを目的として開発されたもので、ウェブサイトやPDFに適用できます",
+        "Sans AI - RMIT University https://www"
+      ],
+      "published_at": "2026-12-15T07:27:29+00:00",
+      "published_display": "2026/12/15 16:27"
+    },
+    {
+      "id": "0d5841d48f35",
+      "title": "Baidu・Tencent・Alibabaの新型AIモデルにNVIDIAの輸出規制対象であるBlackwell GPUの痕跡が見つかる、中国本土に規制対象のGPUを配備したAI研究所が6か所存在か",
+      "title_ja": "Baidu・Tencent・Alibabaの新型AIモデルにNVIDIAの輸出規制対象であるBlackwell GPUの痕跡が見つかる、中国本土に規制対象のGPUを配備したAI研究所が6か所存在か",
+      "url": "https://gigazine.net/news/20261215-tencent-alibaba-nvidia/",
+      "source": "はてなブックマーク (AI人気)",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🛠️ 活用ツール・エージェント",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "NVIDIAのBlackwell UltraフラッグシップモデルであるB300は、規制によりアメリカから中国への輸出が制限されています",
+        "それにもかかわらず、中国のテクノロジー大手であるBaidu(百度)がGitHubに公開したバグ報告でB300を使用している痕跡が見つかっているほか、TencentとAlibabaのAIモデルにもNVIDIA製Blackwell GPUの特"
+      ],
+      "published_at": "2026-12-15T07:06:10+00:00",
+      "published_display": "2026/12/15 16:06"
+    },
+    {
+      "id": "140537dced5b",
+      "title": "In 2026, AI entertainment was still too sloppy for its own good",
+      "title_ja": "In 2026, AI entertainment was still too sloppy for its own good",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "source": "The Verge (AI)",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology",
+        "But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen",
+        "Though many of them were reminders of how […]"
+      ],
+      "published_at": "2026-12-15T07:00:00-05:00",
+      "published_display": "2026/12/15 21:00"
+    },
+    {
+      "id": "f036bbe986dc",
+      "title": "AI攻撃は「数分」で認証情報を奪う　Googleが挙げる4つのリスクとは",
+      "title_ja": "AI攻撃は「数分」で認証情報を奪う　Googleが挙げる4つのリスクとは",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news072.html",
+      "source": "ITmedia エンタープライズ",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🏢 パートナー・クラウド動向",
+      "partner_tags": [
+        "Google Cloud"
+      ],
+      "is_partner_related": true,
+      "summary_bullets": [
+        "Google Cloudによると、AIエージェントを使う攻撃では、偵察から認証情報の収集までにかかる時間が数日から数分に縮まった",
+        "Google Cloudは、アカウント乗っ取りにつながるリスクを4つに分類し、優先すべき対策を公開した",
+        "同社が挙げる4つのリスクとは何か"
+      ],
+      "published_at": "2026-12-15T07:00:00+09:00",
+      "published_display": "2026/12/15 07:00"
+    },
+    {
+      "id": "321b98f8b55d",
+      "title": "韓国で大学哲学科の競争率が急上昇、高麗大は113倍に…「食えない学問」がAI時代に再評価 - 内外タイムス",
+      "title_ja": "韓国で大学哲学科の競争率が急上昇、高麗大は113倍に…「食えない学問」がAI時代に再評価 - 内外タイムス",
+      "url": "https://naigaitimes.com/society/589868/",
+      "source": "はてなブックマーク (AI人気)",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🛠️ 活用ツール・エージェント",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "提携配信先 国内最大級ニュースポータル ライブドアニュース ドコモのニュースポータル dメニューニュース 楽天の総合ニュースポータル 楽天Infoseek コメントで楽しむニュース ニコニコニュース ソニーのニュースアプリ ニューススイート AIでニュースをパーソナライズ Googleニュース JX通信社のニュースアプリ NewsDi"
+      ],
+      "published_at": "2026-12-15T06:38:03+00:00",
+      "published_display": "2026/12/15 15:38"
+    },
+    {
+      "id": "fd69f5244e9f",
+      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "title_ja": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "source": "The Verge (AI)",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "🛠️ 活用ツール・エージェント",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend",
+        "In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device […]"
+      ],
+      "published_at": "2026-12-15T06:30:59-05:00",
+      "published_display": "2026/12/15 20:30"
+    },
+    {
+      "id": "e54f670a559d",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "title_ja": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI Blog",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "🛠️ 活用ツール・エージェント",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "Enterprise AI use more than doubled in 2026, and agents spread across industries",
+        "See how frontier firms work with AI and how to prepare for agentic enterprises in 2027"
+      ],
+      "published_at": "2026-12-15T06:00:00+00:00",
+      "published_display": "2026/12/15 15:00"
+    },
+    {
+      "id": "de9d5f1af708",
+      "title": "Nano Banana 3 のご紹介: エンタープライズ規模で、あらゆる画像を高精度かつ自在に制御 - Google Cloud",
+      "title_ja": "Nano Banana 3 のご紹介: エンタープライズ規模で、あらゆる画像を高精度かつ自在に制御 - Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONWR5LTlLUXdFTUpSZVlKVUFhOG0wR0phaTBYY3NneDVjQjR6b3ptZ0MzaXBjLUdFY3ZKRzlvVVNGcVZ0MnM5cnhtUnNpSUdBbUtSZG9NNnhKRVBHU1ZrZ2FVdmNhZmduQUZOUHJIQ3pnQUk1OFJIOVY5bzk2dWloTmowQU1sOHU5dmg2bG1UZw?oc=5",
+      "source": "Google Cloud & Vertex AI ニュース",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🏢 パートナー・クラウド動向",
+      "partner_tags": [
+        "Google Cloud"
+      ],
+      "is_partner_related": true,
+      "summary_bullets": [
+        "Nano Banana 3 のご紹介: エンタープライズ規模で、あらゆる画像を高精度かつ自在に制御 Google Cloud"
+      ],
+      "published_at": "2026-12-15T02:09:06+00:00",
+      "published_display": "2026/12/15 11:09"
+    },
+    {
+      "id": "c8ead9aa020b",
+      "title": "スタメン: AI エージェントを活用し、「TUNAG」の中核を担うシステムの運用基盤を約 2.5 か月で Google Cloud に移行することに成功 - Google Cloud",
+      "title_ja": "スタメン: AI エージェントを活用し、「TUNAG」の中核を担うシステムの運用基盤を約 2.5 か月で Google Cloud に移行することに成功 - Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVmlBVl80b1dZZ0hQdkFyNTRzWjk0WW1aZE5DM01FX0ZkaTNaeEUyTjFsaW9tWFRiQTlnRnM5QzlWZTlUeGNaOXdwTUJIRm9BcXVNYVE1c3hyTjZVMmZnOG5jU21kY0w4MzQzby1tekRTVmlmTnozY0swbndHS21SLW9WRDJWYjlvWjlzYmsxbjViOVlzX2RMYzJRZURQMU01d1J1NkRrUzZ1OUtnZTJOYVk2WUs1Wk9Td1hHbV84dFhiSUJ4MGNnek5TY1RGaGsxZWhJ?oc=5",
+      "source": "Google Cloud & Vertex AI ニュース",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🏢 パートナー・クラウド動向",
+      "partner_tags": [
+        "Google Cloud"
+      ],
+      "is_partner_related": true,
+      "summary_bullets": [
+        "スタメン: AI エージェントを活用し、「TUNAG」の中核を担うシステムの運用基盤を約 2",
+        "5 か月で Google Cloud に移行することに成功 Google Cloud"
+      ],
+      "published_at": "2026-12-15T01:15:47+00:00",
+      "published_display": "2026/12/15 10:15"
+    },
+    {
+      "id": "e3e1b54056dd",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "title_ja": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "source": "TechCrunch AI",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "🛠️ 活用ツール・エージェント",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue"
+      ],
+      "published_at": "2026-12-15T00:46:47+00:00",
+      "published_display": "2026/12/15 09:46"
+    },
+    {
+      "id": "df37239894d1",
+      "title": "野村総合研究所、Claude Partner Networkの正規リセラープログラムに新たに参加 - Nomura Research Institute (NRI)",
+      "title_ja": "野村総合研究所、Claude Partner Networkの正規リセラープログラムに新たに参加 - Nomura Research Institute (NRI)",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpQ2VaYlBuNmVfem5ZbGhmMkJXYjdfMGFPX1dJNUx3YWFBV2pZd2VpN2xZNUwxeHFpT3k5Z3JnX1BSSVFER29HZTJEanJ6anVPOTZOOTI1OEExa1kt?oc=5",
+      "source": "パートナー動向 (Accenture / Deloitte / NRI)",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🏢 パートナー・クラウド動向",
+      "partner_tags": [
+        "NRI"
+      ],
+      "is_partner_related": true,
+      "summary_bullets": [
+        "野村総合研究所、Claude Partner Networkの正規リセラープログラムに新たに参加 Nomura Research Institute (NRI)"
+      ],
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "published_display": "2026/12/15 09:00"
+    },
+    {
+      "id": "b0393e586f0e",
+      "title": "AIが書いたコードの「テスト合格」は約4分の3が見かけだけ、Googleが1300回超の実験から導いた4つの対策（テクノエッジ） - Yahoo!ニュース",
+      "title_ja": "AIが書いたコードの「テスト合格」は約4分の3が見かけだけ、Googleが1300回超の実験から導いた4つの対策（テクノエッジ） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11Q2g0Nlk5XzJFTW1sMF9nM2tqUXBfQmJmTjJPOGhacWZZbG5DMXBBX2Q3Z1VRdy1SbE9FTDU0QUI1VXByRXNnZDMtNFExcEpwUGJvdGEwWGpOSjFVa1czMDl6bXgzQThSczUtUFJYT0UyQ1Y3Uk9RR0tRRTZUOTA?oc=5",
+      "source": "Google Cloud & Vertex AI ニュース",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "✨ Gemini・Google AI",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "AIが書いたコードの「テスト合格」は約4分の3が見かけだけ、Googleが1300回超の実験から導いた4つの対策（テクノエッジ） Yahoo"
+      ],
+      "published_at": "2026-12-14T23:39:04+00:00",
+      "published_display": "2026/12/15 08:39"
+    },
+    {
+      "id": "23f11c362a84",
+      "title": "AIが書いたコードの「テスト合格」は約4分の3が見かけだけ、Googleが1300回超の実験から導いた4つの対策 1枚目の写真・画像 - テクノエッジ TechnoEdge",
+      "title_ja": "AIが書いたコードの「テスト合格」は約4分の3が見かけだけ、Googleが1300回超の実験から導いた4つの対策 1枚目の写真・画像 - テクノエッジ TechnoEdge",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GWGszYlhZbG1vbDgzSVk4QnI0bm1TeUE1THk0MGVuenhwMU83TXZCRzhualkzY19kWUtNY0dkOVI1aklseTlZS3ZtaWNSOGhxUFdTTnpLNGdTZl9PbXBCM1M5MWRZcUxGM0tSSUFYTVU1c3ow?oc=5",
+      "source": "Google Cloud & Vertex AI ニュース",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "✨ Gemini・Google AI",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "AIが書いたコードの「テスト合格」は約4分の3が見かけだけ、Googleが1300回超の実験から導いた4つの対策 1枚目の写真・画像 テクノエッジ TechnoEdge"
+      ],
+      "published_at": "2026-12-14T23:39:04+00:00",
+      "published_display": "2026/12/15 08:39"
+    },
+    {
+      "id": "334a89a77013",
+      "title": "AI攻撃は「数分」で認証情報を奪う Googleが挙げる4つのリスクとは - ITmedia",
+      "title_ja": "AI攻撃は「数分」で認証情報を奪う Googleが挙げる4つのリスクとは - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aQnI4SWhSQi1HZE03RTZ1SFRHLUtRVjJCRHR4X2pBYU92a1Q2TnlaTWpjTWY1aDBTYjNYSkNZSVFhSUxySDE1TXZyV0tyNC1uc0VjOFVWbElvajJjWDZ6QUZ1OVB6SWk5U01LQnU1blZMZTJs?oc=5",
+      "source": "Google Cloud & Vertex AI ニュース",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "✨ Gemini・Google AI",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "AI攻撃は「数分」で認証情報を奪う Googleが挙げる4つのリスクとは ITmedia"
+      ],
+      "published_at": "2026-12-14T22:00:00+00:00",
+      "published_display": "2026/12/15 07:00"
+    },
+    {
+      "id": "b5d2b5194c81",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "title_ja": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch AI",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "Perplexity's pivot to enterprise AI is working"
+      ],
+      "published_at": "2026-12-14T20:41:52+00:00",
+      "published_display": "2026/12/15 05:41"
+    },
+    {
+      "id": "53eeebd85e5e",
+      "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+      "title_ja": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+      "source": "AWS Machine Learning Blog",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🏢 パートナー・クラウド動向",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results",
+        "This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure"
+      ],
+      "published_at": "2026-12-14T20:02:11+00:00",
+      "published_display": "2026/12/15 05:02"
+    },
+    {
+      "id": "e51c3233882c",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "title_ja": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI Blog",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop",
+        "Dress up an elf, design your own toy, or put your own spin on a classic holiday story"
+      ],
+      "published_at": "2026-12-14T20:00:00+00:00",
+      "published_display": "2026/12/15 05:00"
+    },
+    {
+      "id": "4cd3fa94dde1",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "title_ja": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch AI",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "Skydive allows you to control your computer by speaking to OpenAI's models directly"
+      ],
+      "published_at": "2026-12-14T19:38:11+00:00",
+      "published_display": "2026/12/15 04:38"
+    },
+    {
+      "id": "e2de822f1412",
+      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "title_ja": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+      "source": "AWS Machine Learning Blog",
+      "source_lang": "ja",
+      "is_foreign": false,
+      "category": "🛠️ 活用ツール・エージェント",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "At re:Invent 2026, agents were at the center of the conversation",
+        "Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run agents"
+      ],
+      "published_at": "2026-12-14T18:44:07+00:00",
+      "published_display": "2026/12/15 03:44"
+    },
+    {
+      "id": "86571d825b03",
+      "title": "We might be easier to clone than we think",
+      "title_ja": "We might be easier to clone than we think",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "source": "MIT Technology Review (AI)",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "🏢 パートナー・クラウド動向",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "This story originally appeared in The Algorithm, our weekly newsletter on AI",
+        "To get stories like this in your inbox first, sign up here",
+        "In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey"
+      ],
+      "published_at": "2026-12-14T18:07:49+00:00",
+      "published_display": "2026/12/15 03:07"
+    },
+    {
+      "id": "1bd0291fec70",
+      "title": "Meet Skydive",
+      "title_ja": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI Blog",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "Skydive lets ChatGPT see and operate your Mac in real time",
+        "Give it typed or voice instructions and guide it while it works"
+      ],
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "published_display": "2026/12/15 03:00"
+    },
+    {
+      "id": "a9801a158314",
+      "title": "Is insurance the answer?",
+      "title_ja": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI Blog",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "🛠️ 活用ツール・エージェント",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs"
+      ],
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "published_display": "2026/12/15 03:00"
+    },
+    {
+      "id": "4d68f6572932",
+      "title": "Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits",
+      "title_ja": "Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits",
+      "url": "https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/",
+      "source": "Google Cloud Blog (公式)",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "🛠️ 活用ツール・エージェント",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "Over the past year, we rebuilt two core pieces of the Dataflow streaming shuffle: how Streaming Engine backend workers deliver messages to each other over remote procedure calls (RPCs), and how they commit state",
+        "Both changes are on by default for Streaming Engine pipelines, so you don't need to change your code or configuration",
+        "By consolidating RPCs between backend workers and isolating slow keys during state commits, these changes reduce shuffle overhead, curb memory spikes under load, and help lower tail latency and Streaming Engine resource usage"
+      ],
+      "published_at": "2026-12-14T17:00:00+00:00",
+      "published_display": "2026/12/15 02:00"
+    },
+    {
+      "id": "186c32ed56f1",
+      "title": "GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets",
+      "title_ja": "GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets",
+      "url": "https://cloud.google.com/blog/products/networking/gke-granular-nat/",
+      "source": "Google Cloud Blog (公式)",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "🛠️ 活用ツール・エージェント",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "When applications running in Google Kubernetes Engine (GKE) connect to external partner APIs, payment processors, or regulated on-premises databases, the receiving firewall almost always requires a predictable source IP address on its allowlist",
+        "Currently, Cloud NAT handles source-based egress predictability for non-GKE workloads via new source-based NAT rules , allocating dedicated NAT IPs by source IP range",
+        "Kubernetes, however, requires more granular management because pods are constantly scheduled across different nodes with dynamic, short-lived source IPs"
+      ],
+      "published_at": "2026-12-14T17:00:00+00:00",
+      "published_display": "2026/12/15 02:00"
     },
     {
       "id": "48f9229dd9a0",
@@ -78,746 +1058,10 @@
       "published_display": "2026/12/14 14:20"
     },
     {
-      "id": "799429f107c3",
-      "title": "AIが性能を確かめながらCADを修正",
-      "title_ja": "AIが性能を確かめながらCADを修正",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
-      "source": "ITmedia AI+",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🛠️ 活用ツール・エージェント",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "FAIは、構造設計向けAIエージェント「Φ-DesignAgent」について発表した",
-        "既存のCADデータと要件書を基に、AIが設計変更とシミュレーションを繰り返し、設計要件を満たす複数の設計案を生成する",
-        "製法ごとの制約を考慮した編集可能なCADデータに加え、シミュレーション結果と考察をまとめたレポートも出力できる"
-      ],
-      "published_at": "2026-12-14T14:00:00+09:00",
-      "published_display": "2026/12/14 14:00"
-    },
-    {
-      "id": "c7f3249c3e64",
-      "title": "「Instagram」「Muse」などで障害か　不具合の報告相次ぐ",
-      "title_ja": "「Instagram」「Muse」などで障害か　不具合の報告相次ぐ",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000004002/",
-      "source": "ITmedia AI+",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "米Metaが提供する「Instagram」やAIサービス「Muse」などで不具合が生じているとの報告が、12月14日午後1時ごろからX上で相次いでいる"
-      ],
-      "published_at": "2026-12-14T13:56:28+09:00",
-      "published_display": "2026/12/14 13:56"
-    },
-    {
-      "id": "06e9ad2fe8b2",
-      "title": "OpenAIがAIで数学の難問「ABC予想」「シャヌエル予想」「拡張リーマン予想」を証明したとする論文を公開、e＋πはやはり超越数なのか",
-      "title_ja": "OpenAIがAIで数学の難問「ABC予想」「シャヌエル予想」「拡張リーマン予想」を証明したとする論文を公開、e＋πはやはり超越数なのか",
-      "url": "https://gigazine.net/news/20261214-openai-math-papers-abc-hypothesis/",
-      "source": "GIGAZINE (AI)",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "OpenAIが2026年12月12日、社内のAIモデルを使って数学の難問として知られる「ABC予想」や「拡張リーマン予想」などを証明したとする論文を公開しました",
-        "今回の研究には、OpenAIが2026年11月に行列乗算の計算量に関する難問を解決したと発表した際に用いられた数学的理論が応用されています"
-      ],
-      "published_at": "2026-12-14T13:33:00+09:00",
-      "published_display": "2026/12/14 13:33"
-    },
-    {
-      "id": "6cd68a963e22",
-      "title": "NVIDIAのAIチップがMegaspeed経由で中国に密輸されていると分析した組織が「これは氷山の一角に過ぎない」と語る",
-      "title_ja": "NVIDIAのAIチップがMegaspeed経由で中国に密輸されていると分析した組織が「これは氷山の一角に過ぎない」と語る",
-      "url": "https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/",
-      "source": "GIGAZINE (AI)",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "アメリカは最先端のAIチップが中国に渡ることを規制することでAI開発競争を優位に進めようとしていますが、中国はさまざまな手でNVIDIAの最新AIチップを密輸しており、この疑惑の中心にいるのがシンガポールの企業であるMegaspeedです",
-        "そんなMegaspeedによるAIチップの中国への密輸疑惑を調査した非営利団体の幹部が、「これは氷山の一角に過ぎない」と語っています"
-      ],
-      "published_at": "2026-12-14T13:21:00+09:00",
-      "published_display": "2026/12/14 13:21"
-    },
-    {
-      "id": "26cb13a881c2",
-      "title": "PFNに不正アクセス、ソースコードや顧客情報漏えいか　法人向けAIクラウド「PFCP」停止",
-      "title_ja": "PFNに不正アクセス、ソースコードや顧客情報漏えいか　法人向けAIクラウド「PFCP」停止",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/",
-      "source": "ITmedia AI+",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "開発者向けシステムのアカウントが第三者に不正取得され、情報を窃取されたという"
-      ],
-      "published_at": "2026-12-14T13:14:43+09:00",
-      "published_display": "2026/12/14 13:14"
-    },
-    {
-      "id": "3390da90cf49",
-      "title": "「サイバーセキュリティの観点でAIは長期的には防衛側有利に働く」とAnthropicが主張",
-      "title_ja": "「サイバーセキュリティの観点でAIは長期的には防衛側有利に働く」とAnthropicが主張",
-      "url": "https://gigazine.net/news/20261214-anthropic-ai-transition-defenders-advantage/",
-      "source": "GIGAZINE (AI)",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "AIの性能向上によってソフトウェアなどの脆弱性の報告数が劇的に増加しています",
-        "こうした状況は攻撃者に悪用されかねないと危惧するところですが、Anthropicは「長期的には防衛側有利に働く」と主張しています"
-      ],
-      "published_at": "2026-12-14T13:02:00+09:00",
-      "published_display": "2026/12/14 13:02"
-    },
-    {
-      "id": "172c134a2c62",
-      "title": "DeepSeek-V4.1-Flashをサイバー防御向けに強化学習したモデル「Forge-cyber-1」が登場、OpenAIやGoogleの最先端モデルに並ぶ性能",
-      "title_ja": "DeepSeek-V4.1-Flashをサイバー防御向けに強化学習したモデル「Forge-cyber-1」が登場、OpenAIやGoogleの最先端モデルに並ぶ性能",
-      "url": "https://gigazine.net/news/20261214-forge-cyber-1/",
-      "source": "GIGAZINE (AI)",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "AI企業のFireworksが、「オープンモデルをトレーニングすることで柔軟性の高い脆弱(ぜいじゃく)性修正モデルを開発する」という概念を実証するため、「DeepSeek-V4",
-        "1-Flash」追加学習を施したモデル「Forge-cyber-1 preview」を開発したことを明らかにしました"
-      ],
-      "published_at": "2026-12-14T12:40:00+09:00",
-      "published_display": "2026/12/14 12:40"
-    },
-    {
-      "id": "31483e084c8d",
-      "title": "Googleが電力網の効率化のためのAI「CANOS-PST」と「CANOS-Switch」を発表",
-      "title_ja": "Googleが電力網の効率化のためのAI「CANOS-PST」と「CANOS-Switch」を発表",
-      "url": "https://gigazine.net/news/20261214-google-canos-pst-switch/",
-      "source": "GIGAZINE (AI)",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "✨ Gemini・Google AI",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "送配電網では電力を各所へ適切に振り分けるという作業が行われていますが、この作業には多大なコストがかかります",
-        "これを効率化するというAIモデル「CANOS-PST」と「CANOS-Switch」をGoogle DeepMindが発表しました"
-      ],
-      "published_at": "2026-12-14T12:30:00+09:00",
-      "published_display": "2026/12/14 12:30"
-    },
-    {
-      "id": "5298751e02a2",
-      "title": "AIが日常タスクにどれだけ役立つかを測定するベンチマーク「PSIVal」をMetaが発表、数年にわたって持続するタスクでの性能を測定可能",
-      "title_ja": "AIが日常タスクにどれだけ役立つかを測定するベンチマーク「PSIVal」をMetaが発表、数年にわたって持続するタスクでの性能を測定可能",
-      "url": "https://gigazine.net/news/20261214-meta-psival/",
-      "source": "GIGAZINE (AI)",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🛠️ 活用ツール・エージェント",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "個別のタスクを数カ月から数年かけて実行することを想定したベンチマーク「PSIVal」をMetaが発表しました",
-        "住宅の購入、親の介護、転職といった長期間考える必要があるタスクをAIエージェントがどれだけこなせるかを測定できます"
-      ],
-      "published_at": "2026-12-14T12:25:00+09:00",
-      "published_display": "2026/12/14 12:25"
-    },
-    {
-      "id": "62e710c92e9f",
-      "title": "生成AIの影響が大きい職種、初任給が11%減……中途も　転職も減り、賃金交渉で企業側有利　米国雇用データ分析",
-      "title_ja": "生成AIの影響が大きい職種、初任給が11%減……中途も　転職も減り、賃金交渉で企業側有利　米国雇用データ分析",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/",
-      "source": "ITmedia AI+",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "スペインのナバーラ大学などに所属する研究者らが発表した論文「The Wage Effects of Generative AI *」は、生成AIの影響を受けやすい（曝露度が高い）職種で、ChatGPT公開後に賃金や転職行動がどう変化したかを米国のデータで分析した研究報告だ"
-      ],
-      "published_at": "2026-12-14T12:00:00+09:00",
-      "published_display": "2026/12/14 12:00"
-    },
-    {
-      "id": "31274be31ee3",
-      "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張　AIが生成した論文原稿12本を公開",
-      "title_ja": "OpenAI、「リーマン予想」や「abc予想」の証明を主張　AIが生成した論文原稿12本を公開",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
-      "source": "ITmedia AI+",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "OpenAIは、GitHubの「openai/math」リポジトリを更新し、「拡張リーマン予想」や「abc予想」「シャヌエル予想」などを証明したとする論文原稿12本と、Leanによる形式化資料を追加した",
-        "未公開の社内AIモデルが「算術的テンソル幾何」などを用いて生成したもので、同社は完成論文ではなく生の研究データと位置付けている"
-      ],
-      "published_at": "2026-12-14T11:31:32+09:00",
-      "published_display": "2026/12/14 11:31"
-    },
-    {
-      "id": "5e1eb89d377e",
-      "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ　第三者機関の性能評価は",
-      "title_ja": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ　第三者機関の性能評価は",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003988/",
-      "source": "ITmedia AI+",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "OpenAIのプロダクト責任者、ティボー・ソティオ氏（通称Tibo）は自身のXで、「GPT-6",
-        "3 Astra」をlowかmediumで使うよう勧めた"
-      ],
-      "published_at": "2026-12-14T09:21:51+09:00",
-      "published_display": "2026/12/14 09:21"
-    },
-    {
-      "id": "e7e485967ef5",
-      "title": "クラウドの「置き場所」悪くても、5割が引っ越しできず　調査で判明した“移転の壁”",
-      "title_ja": "クラウドの「置き場所」悪くても、5割が引っ越しできず　調査で判明した“移転の壁”",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news028.html",
-      "source": "ITmedia エンタープライズ",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🏢 パートナー・クラウド動向",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "企業の50％が、クラウドで処理を動かす置き場所がユーザーやデータから離れていると知りながら、移転できずにいる",
-        "Akamaiの調査で分かった",
-        "82％は重要業務で応答時間の目標を満たせていない"
-      ],
-      "published_at": "2026-12-14T09:00:00+09:00",
-      "published_display": "2026/12/14 09:00"
-    },
-    {
-      "id": "0c068698008b",
-      "title": "Anthropic、Claudeユーザー49万人にAIでインタビュー　最多要望は「より安全なAI」",
-      "title_ja": "Anthropic、Claudeユーザー49万人にAIでインタビュー　最多要望は「より安全なAI」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/",
-      "source": "ITmedia AI+",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "Anthropicは、180カ国のClaudeユーザー約49万人を対象にした大規模AIインタビュー調査の結果を公開した",
-        "Anthropicに望むことでは、北米や欧州、東アジアで「より安全なAI」が最多だった一方、アフリカや中南米では料金引き下げなどアクセスの改善が首位となった",
-        "開発速度や労働代替への期待にも地域差が見られた"
-      ],
-      "published_at": "2026-12-14T07:52:31+09:00",
-      "published_display": "2026/12/14 07:52"
-    },
-    {
-      "id": "bac86d0ee306",
-      "title": "Google、法人・業務向けAIエージェント「Gemini エージェント」のグローバル展開と新機能を発表（窓の杜） - Yahoo!ニュース",
-      "title_ja": "Google、法人・業務向けAIエージェント「Gemini エージェント」のグローバル展開と新機能を発表（窓の杜） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LZTNlVEZ3SFQwSU03S3FzWlhFSnZTdFhMZnlQVVlsTjBHbHRqeFEzNVpVUC00c3FJQ25Ud05SV2VQd3VFdFFfUVpPR2dhUDI1NDZRZ1M1dE40WDhFcEhNM1lDT3hxQ1JJLXZOSzFkTC1vWlBQZ29zX0p0ek1oSGM?oc=5",
-      "source": "Google Cloud & Vertex AI ニュース",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "✨ Gemini・Google AI",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "Google、法人・業務向けAIエージェント「Gemini エージェント」のグローバル展開と新機能を発表（窓の杜） Yahoo"
-      ],
-      "published_at": "2026-12-14T07:49:00+00:00",
-      "published_display": "2026/12/14 16:49"
-    },
-    {
-      "id": "5b4bcc025cb3",
-      "title": "ラジオ局アナウンサー「AIに推しの曲のリクエストを全国の放送局に送らせる方法…みたいなnoteを見つけた、だから同じ文言で同じ曲へのリクエストが大量に届いていたのか」",
-      "title_ja": "ラジオ局アナウンサー「AIに推しの曲のリクエストを全国の放送局に送らせる方法…みたいなnoteを見つけた、だから同じ文言で同じ曲へのリクエストが大量に届いていたのか」",
-      "url": "https://togetter.com/li/2783462",
-      "source": "はてなブックマーク (AI人気)",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🛠️ 活用ツール・エージェント",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "ラジオ局アナウンサー「AIに推しの曲のリクエストを全国の放送局に送らせる方法…みたいなnoteを見つけた、だから同じ文言で同じ曲へのリクエストが大量に届いていたのか」"
-      ],
-      "published_at": "2026-12-14T07:03:16+00:00",
-      "published_display": "2026/12/14 16:03"
-    },
-    {
-      "id": "58b7a49f1623",
-      "title": "AWSの請求、何にいくら使っている？　C&R社と台湾ECVの新会社が狙う「移行後」の無駄",
-      "title_ja": "AWSの請求、何にいくら使っている？　C&R社と台湾ECVの新会社が狙う「移行後」の無駄",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news084.html",
-      "source": "ITmedia エンタープライズ",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🏢 パートナー・クラウド動向",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "クラウド移行が進む一方、従量課金による費用の増加や設定の不備、運用人材の不足に悩む企業は多い",
-        "AWSのパートナーである台湾企業と日本企業が設立する合弁会社は、これらの課題にどう対処するのか"
-      ],
-      "published_at": "2026-12-14T07:00:00+09:00",
-      "published_display": "2026/12/14 07:00"
-    },
-    {
-      "id": "8425917c896d",
-      "title": "「国内にデータを置けばソブリン」は誤解　有事に問われる「誰が止められるか」",
-      "title_ja": "「国内にデータを置けばソブリン」は誤解　有事に問われる「誰が止められるか」",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news023.html",
-      "source": "ITmedia エンタープライズ",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🏢 パートナー・クラウド動向",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "AIによる情報漏えいは、外部からの侵入がなくても起こる",
-        "対策として注目される「ソブリンAI」を「データを国内に置くこと」と捉える企業は多いが、それだけでは不十分だという",
-        "では、AIとデータの「主権」を握るとは何を意味するのか"
-      ],
-      "published_at": "2026-12-14T07:00:00+09:00",
-      "published_display": "2026/12/14 07:00"
-    },
-    {
-      "id": "4c8a5671ad8e",
-      "title": "MetaのAI「Muse」に障害か、13時過ぎから「ウォーミングアップ中」のまま利用できず　Instagramにも報告が拡大、公式発表はなし（テクノエッジ） - Yahoo!ニュース",
-      "title_ja": "MetaのAI「Muse」に障害か、13時過ぎから「ウォーミングアップ中」のまま利用できず　Instagramにも報告が拡大、公式発表はなし（テクノエッジ） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/3b5e0aee47c2bc96b347349a863a772d68c714e1",
-      "source": "はてなブックマーク (AI人気)",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🛠️ 活用ツール・エージェント",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "MetaのAI「Muse」に障害か、13時過ぎから「ウォーミングアップ中」のまま利用できず　Instagramにも報告が拡大、公式発表はなし（テクノエッジ） - Yahoo"
-      ],
-      "published_at": "2026-12-14T06:03:10+00:00",
-      "published_display": "2026/12/14 15:03"
-    },
-    {
-      "id": "7a4776699bf4",
-      "title": "更新：MetaのAI「Muse」に障害か、13時過ぎから「ウォーミングアップ中」のまま利用できず　Instagramにも報告が拡大、公式発表はなし | テクノエッジ TechnoEdge",
-      "title_ja": "更新：MetaのAI「Muse」に障害か、13時過ぎから「ウォーミングアップ中」のまま利用できず　Instagramにも報告が拡大、公式発表はなし | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/14/5999.html",
-      "source": "はてなブックマーク (AI人気)",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🛠️ 活用ツール・エージェント",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "【15時20分追記】編集部の環境では、14時ごろにMuseが復旧しました",
-        "障害情報サイトのInstatusでは、直近1時間の報告件数が14時30分ごろの約4900件を山に減少へ転じています",
-        "Metaは15時過ぎの時点で、障害について発表していません"
-      ],
-      "published_at": "2026-12-14T05:42:34+00:00",
-      "published_display": "2026/12/14 14:42"
-    },
-    {
-      "id": "ed665b98b996",
-      "title": "Google、文字起こしAIの新モデル2種を発表 最長8時間の録音処理とリアルタイム通話に対応 - NOVAIST",
-      "title_ja": "Google、文字起こしAIの新モデル2種を発表 最長8時間の録音処理とリアルタイム通話に対応 - NOVAIST",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FaXRWeWphYXJRby0zRHF2emhTb1BxWDNrWVV0LVdZVVFYRXlNcXhreS1YaDlqRFBqNG1icWc4NWxmYWk4RDVVb3Zody1OZ1JGbU42SGVKTnlWV1pGWUtyUi1mSQ?oc=5",
-      "source": "Google Cloud & Vertex AI ニュース",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "✨ Gemini・Google AI",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "Google、文字起こしAIの新モデル2種を発表 最長8時間の録音処理とリアルタイム通話に対応 NOVAIST"
-      ],
-      "published_at": "2026-12-14T05:21:52+00:00",
-      "published_display": "2026/12/14 14:21"
-    },
-    {
-      "id": "01bbd911d214",
-      "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する？ - ITmedia",
-      "title_ja": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する？ - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RVWxtamE4VEtlVkRwYnhLdlNNMlByMHhoZk14UmI5dGJ6U1RxYkhycVEtd05ZSHFqSklwblpXN3RXTG4ycF82V1RsbUpFbkxBdlB0NE1oaUZ5eVZxMUdjWjZ6TDJYb0pDaEJEN3lIa2dqU0tU?oc=5",
-      "source": "パートナー動向 (Accenture / Deloitte / NRI)",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🏢 パートナー・クラウド動向",
-      "partner_tags": [
-        "Accenture"
-      ],
-      "is_partner_related": true,
-      "summary_bullets": [
-        "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する"
-      ],
-      "published_at": "2026-12-14T05:20:00+00:00",
-      "published_display": "2026/12/14 14:20"
-    },
-    {
-      "id": "db463e019c91",
-      "title": "AI で前提が変わったので、プロダクトエンジニア指針を作った - READYFOR Tech Blog",
-      "title_ja": "AI で前提が変わったので、プロダクトエンジニア指針を作った - READYFOR Tech Blog",
-      "url": "https://tech.readyfor.jp/entry/readyfor-product-engineer-guideline-202607",
-      "source": "はてなブックマーク (AI人気)",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🛠️ 活用ツール・エージェント",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "本記事は READYFOR 株式会社の READYFOR Advent Calendar 2026 の 14 日目の記事です",
-        "はじめに READYFOR 株式会社でプリンシパルエンジニア、テックリード、エンジニアリングマネージャーをしている @yuji_developer です",
-        "今年の 7 月にプロダクト＆エンジニアリング部で「READYFOR プロダクトエンジニア指針（2026"
-      ],
-      "published_at": "2026-12-14T04:33:33+00:00",
-      "published_display": "2026/12/14 13:33"
-    },
-    {
-      "id": "f91c1a24c4f3",
-      "title": "AIモデルの仕組み「分かっていない」 アンソロピックCEOが警告",
-      "title_ja": "AIモデルの仕組み「分かっていない」 アンソロピックCEOが警告",
-      "url": "https://www.afpbb.com/articles/-/3667216",
-      "source": "はてなブックマーク (AI人気)",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🛠️ 活用ツール・エージェント",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "この写真にはショッキングな表現、または18歳以上の年齢制限の対象となる内容が含まれます",
-        "ご覧になる場合にはご了承の上、クリックしてください",
-        "【12月14日 AFP】米人工知能（AI）開発大手アンソロピックのダリオ・アモデイ最高経営責任者（CEO）は、AIについて「予測不可能な」技術だと述べ、同社でもAIモデルの内"
-      ],
-      "published_at": "2026-12-14T04:25:23+00:00",
-      "published_display": "2026/12/14 13:25"
-    },
-    {
-      "id": "2f1c64750a19",
-      "title": "ローカルで実行可能な音楽生成AI「ACE Music v1 Flash」が登場したので使ってみた、商用モデルを超える性能で日本語ボーカル付き楽曲を数秒で作成可能",
-      "title_ja": "ローカルで実行可能な音楽生成AI「ACE Music v1 Flash」が登場したので使ってみた、商用モデルを超える性能で日本語ボーカル付き楽曲を数秒で作成可能",
-      "url": "https://gigazine.net/news/20261214-ace-music-v1-flash/",
-      "source": "はてなブックマーク (AI人気)",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🛠️ 活用ツール・エージェント",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "PCでローカル実行可能な音楽生成AI「ACE Music v1 Flash」が日本時間の2026年12月12日に公開されました",
-        "無料で使えるオープンウェイトモデルでありながら商用モデルを上回る性能を発揮するとのこと",
-        "実際に使ってみたら短時間で日本語ボーカルつき楽曲を生成できたので、アプリのインストール手順から生成手順まで詳し"
-      ],
-      "published_at": "2026-12-14T03:39:13+00:00",
-      "published_display": "2026/12/14 12:39"
-    },
-    {
-      "id": "f612c402373f",
-      "title": "AIエージェントの並行作業で増えた「〇〇だっけ？」をAsanaで解消する - Tabelog Tech Blog",
-      "title_ja": "AIエージェントの並行作業で増えた「〇〇だっけ？」をAsanaで解消する - Tabelog Tech Blog",
-      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261213",
-      "source": "はてなブックマーク (AI人気)",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "この記事は 食べログ Advent Calendar 2026 の13日目の記事です🎅🎄 「案件の設計のために調査していたセッション、どこだっけ",
-        "」 「DevinとClaude Code、どっちだっけ",
-        "Devinには見当たらないからClaude Codeか」 「Macと開発環境、どっちで動かしてたんだっけ"
-      ],
-      "published_at": "2026-12-14T02:59:36+00:00",
-      "published_display": "2026/12/14 11:59"
-    },
-    {
-      "id": "27e06393151d",
-      "title": "いつかポップコーン片手にすべてを任せるために、今はまだAIの質問に答えている - Tabelog Tech Blog",
-      "title_ja": "いつかポップコーン片手にすべてを任せるために、今はまだAIの質問に答えている - Tabelog Tech Blog",
-      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261212",
-      "source": "はてなブックマーク (AI人気)",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🛠️ 活用ツール・エージェント",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "この記事は 食べログ Advent Calendar 2026 の12日目の記事です🎅🎄 こんにちは",
-        "食べログカンパニー 開発本部 飲食店プロダクト開発部 在庫基盤チームの菅原です",
-        "早くAIにすべてを任せて、人間はポップコーンでも食べながら楽をしたいところですが、そううまくはいきません"
-      ],
-      "published_at": "2026-12-14T02:58:53+00:00",
-      "published_display": "2026/12/14 11:58"
-    },
-    {
-      "id": "7c72c06ae878",
-      "title": "アソビュー: BigQuery エディションと Looker で AI Ready なデータ基盤を構築し、レジャー産業全体の DX と活性化に貢献 - Google Cloud",
-      "title_ja": "アソビュー: BigQuery エディションと Looker で AI Ready なデータ基盤を構築し、レジャー産業全体の DX と活性化に貢献 - Google Cloud",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTzVWMGNFeE9pMUFINklLWGhtNDR5U2wxcU94QlpTU3lad1p3dm8zMUZGSUFEcHU5X2VPVHZQR3BGWmFsOU5XNi1oWVBXeWxHamRVckMtYnEtdlN6OGp4eEh2ODFqWkV3Qy11YkdTUTBFY2dfcFJWaXp6MzhGU0xWR1JoRThQclN4S25rWGF0YUl0bDRyTEM1WTREajlFeWRuR2tjYnhxYzNOZDNmZkV1d2F1eGNRVjFjSXNMbnZqV0ZYYjZpWUgwY3BB?oc=5",
-      "source": "Google Cloud & Vertex AI ニュース",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🏢 パートナー・クラウド動向",
-      "partner_tags": [
-        "Google Cloud"
-      ],
-      "is_partner_related": true,
-      "summary_bullets": [
-        "アソビュー: BigQuery エディションと Looker で AI Ready なデータ基盤を構築し、レジャー産業全体の DX と活性化に貢献 Google Cloud"
-      ],
-      "published_at": "2026-12-14T02:25:51+00:00",
-      "published_display": "2026/12/14 11:25"
-    },
-    {
-      "id": "a8645dd2f2f0",
-      "title": "NRIマネジメントレビュー 2026年12月号 | 刊行物 | 野村総合研究所(NRI) - Nomura Research Institute (NRI)",
-      "title_ja": "NRIマネジメントレビュー 2026年12月号 | 刊行物 | 野村総合研究所(NRI) - Nomura Research Institute (NRI)",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tbGpqWEtYYzZjVVFZb0tKaWFvelgxbVdxWVdsbnZuam9menBid0d6VHN3RjU0NUVmVWNfZ3puTS1HSHZJNmpKNXYwdzc1RFVjUVVQbmtGWnE3TWZZSFBlOG9nOUdiWkx3RFlHY092Z2Q4YnNGWjJ4Rg?oc=5",
-      "source": "パートナー動向 (Accenture / Deloitte / NRI)",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🏢 パートナー・クラウド動向",
-      "partner_tags": [
-        "NRI"
-      ],
-      "is_partner_related": true,
-      "summary_bullets": [
-        "NRIマネジメントレビュー 2026年12月号 | 刊行物 | 野村総合研究所(NRI) Nomura Research Institute (NRI)"
-      ],
-      "published_at": "2026-12-14T02:00:00+00:00",
-      "published_display": "2026/12/14 11:00"
-    },
-    {
-      "id": "db9aaf53d1cf",
-      "title": "GoogleのAI生成コンテンツ検出ツール「SynthID Detector」がC2PAに対応、画像や動画の作成元・編集履歴も確認可能に - GIGAZINE",
-      "title_ja": "GoogleのAI生成コンテンツ検出ツール「SynthID Detector」がC2PAに対応、画像や動画の作成元・編集履歴も確認可能に - GIGAZINE",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObWpIbW96VDRfaWpQVXVEZDJpTTNBQlBMR0toVFhKM1NSSG1fREJSRmpDSmRoaUd3UU1LdmhOVDYxVlhDRVYxc09yZEJrNEM5ME5DYTFGX2NWTjRqRWFZMi1uZk91cGJxTXlvRkpVNkNVWjI4bW03dnF3d3dSWVVsajFIaWV4dXM?oc=5",
-      "source": "Google Cloud & Vertex AI ニュース",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🛠️ 活用ツール・エージェント",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "GoogleのAI生成コンテンツ検出ツール「SynthID Detector」がC2PAに対応、画像や動画の作成元・編集履歴も確認可能に GIGAZINE"
-      ],
-      "published_at": "2026-12-14T01:50:00+00:00",
-      "published_display": "2026/12/14 10:50"
-    },
-    {
-      "id": "9258baea3d9c",
-      "title": "【12月第2週のAIニュース】Gemini agent法人展開など実務直結のAI更新まとめ - キーマンズネット",
-      "title_ja": "【12月第2週のAIニュース】Gemini agent法人展開など実務直結のAI更新まとめ - キーマンズネット",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtaUhMemtsYUt1UlV2c3g5SzFvSDh0X0lyOG9lbFg5R0lEUkJOQUVfQ1Q5bWxFcnhCYnZKOEFlMzZtMWhBRmw1VXhMakZwMVV5azZJSHllT1o0d0hwSF81TXRKcXFwQQ?oc=5",
-      "source": "Google Cloud & Vertex AI ニュース",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "✨ Gemini・Google AI",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "【12月第2週のAIニュース】Gemini agent法人展開など実務直結のAI更新まとめ キーマンズネット"
-      ],
-      "published_at": "2026-12-13T22:00:00+00:00",
-      "published_display": "2026/12/14 07:00"
-    },
-    {
-      "id": "55c3c66880e8",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "title_ja": "2027年、Appleはスマートグラスと多数のiPhoneを発売する可能性があります",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "source": "TechCrunch AI",
-      "source_lang": "en",
-      "is_foreign": true,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "Appleは、iPhoneの20周年を記念して、数々の新製品を発表します。"
-      ],
-      "published_at": "2026-12-13T21:51:05+00:00",
-      "published_display": "2026/12/14 06:51"
-    },
-    {
-      "id": "2a7e3f04564e",
-      "title": "Claude users’ biggest request is AI safety",
-      "title_ja": "Claudeユーザーが最も求めるのはAIの安全性",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "source": "TechCrunch AI",
-      "source_lang": "en",
-      "is_foreign": true,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "Anthropicは、490,074人のClaudeおよびClaude Codeユーザーに、AIが生活にどのような影響を与えたか、また当社に何を望んでいるかを尋ねました。"
-      ],
-      "published_at": "2026-12-13T19:33:17+00:00",
-      "published_display": "2026/12/14 04:33"
-    },
-    {
-      "id": "990b8caeb11c",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "title_ja": "インターネット上で話題になっているAIバイキングのくだらない話には、もっと奥深いものがあります。",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "source": "TechCrunch AI",
-      "source_lang": "en",
-      "is_foreign": true,
-      "category": "🎨 画像・動画・マルチモーダル",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "これらの動画は、極右の政治運動の周りに漂うバイキングにインスパイアされたイメージを反映しています。"
-      ],
-      "published_at": "2026-12-13T16:00:00+00:00",
-      "published_display": "2026/12/14 01:00"
-    },
-    {
-      "id": "4e98e05031d5",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "title_ja": "研究者たちは、テトリスのようなビデオゲームがAIによるサイバー攻撃を妨げる可能性があることを発見しました。",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "source": "TechCrunch AI",
-      "source_lang": "en",
-      "is_foreign": true,
-      "category": "🎨 画像・動画・マルチモーダル",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "研究者たちが、AIを活用したサイバー攻撃の脅威の高まりに対抗するのに役立つ可能性のある、 необычныйツールを発見しました。"
-      ],
-      "published_at": "2026-12-13T15:00:00+00:00",
-      "published_display": "2026/12/14 00:00"
-    },
-    {
-      "id": "eaf5c72c2b72",
-      "title": "Google「SynthID Detector」を拡大…AIウォーターマークに制作・編集履歴まで追跡 - BigGo ファイナンス",
-      "title_ja": "Google「SynthID Detector」を拡大…AIウォーターマークに制作・編集履歴まで追跡 - BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tSmZhaURrOGtmWFdsNklpN3hVaDJwS0xZajhUeXRrZUpyUHVfN0dIWDhnSm8wTUl1VWNFbm5OYTNrcU8tYldBTF96Qy1DVE5SWHpoa21KYjk0Mzc4ZVJ0WXlWT1dIeTdKWHNoc0hrM2ZzY0lQ?oc=5",
-      "source": "Google Cloud & Vertex AI ニュース",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "✨ Gemini・Google AI",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "Google「SynthID Detector」を拡大…AIウォーターマークに制作・編集履歴まで追跡 BigGo ファイナンス"
-      ],
-      "published_at": "2026-12-12T22:55:00+00:00",
-      "published_display": "2026/12/13 07:55"
-    },
-    {
-      "id": "8a444f1d7488",
-      "title": "アクセンチュア、AIが迫る破壊と原点回帰 - 日経クロステック",
-      "title_ja": "アクセンチュア、AIが迫る破壊と原点回帰 - 日経クロステック",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NWTkzQ1BNOFo5SEJrRm1Fa3A2ZU1TVkY4WTMtY3JzejhRXzNoRWRYMWR2c3FWR3dDeFVkN3l1Z2FyQ2hMNktYV2hXYkd1SVE2eHYtd0x3Yk1SNGQ3aTVZ?oc=5",
-      "source": "パートナー動向 (Accenture / Deloitte / NRI)",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🏢 パートナー・クラウド動向",
-      "partner_tags": [
-        "Accenture"
-      ],
-      "is_partner_related": true,
-      "summary_bullets": [
-        "アクセンチュア、AIが迫る破壊と原点回帰 日経クロステック"
-      ],
-      "published_at": "2026-12-12T21:54:19+00:00",
-      "published_display": "2026/12/13 06:54"
-    },
-    {
-      "id": "f6a0670d93cf",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "title_ja": "Googleがデータラベリングのスタートアップ企業Mercorとの連携を一時停止した可能性",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "source": "TechCrunch AI",
-      "source_lang": "en",
-      "is_foreign": true,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "このニュースは、Mercorの中国事業に関する非難とは明らかに無関係である。"
-      ],
-      "published_at": "2026-12-12T20:50:56+00:00",
-      "published_display": "2026/12/13 05:50"
-    },
-    {
-      "id": "1c0c83a1c198",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "title_ja": "OpenAIとAnthropicの元安全性担当者が、元雇用主を規制するために議員に働きかける",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "source": "TechCrunch AI",
-      "source_lang": "en",
-      "is_foreign": true,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "OpenAIとAnthropicの元安全性担当従業員が、AIの安全性を確保するための取り組みが、ラボ内の競争圧力によって損なわれているという懸念を理由に、最先端AIの開発を遅らせるための法整備を推進しています。"
-      ],
-      "published_at": "2026-12-12T18:00:00+00:00",
-      "published_display": "2026/12/13 03:00"
-    },
-    {
-      "id": "28d245be502d",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "title_ja": "OpenAI、大幅な収益減速が見られると報道",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "source": "TechCrunch AI",
-      "source_lang": "en",
-      "is_foreign": true,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "OpenAIは11月に収益目標のほとんどを達成できなかったと報じられています"
-      ],
-      "published_at": "2026-12-12T17:27:55+00:00",
-      "published_display": "2026/12/13 02:27"
-    },
-    {
-      "id": "8c91941a16f7",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "title_ja": "研究者がビデオゲームでAIサイバー攻撃を阻止",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "source": "The Verge (AI)",
-      "source_lang": "en",
-      "is_foreign": true,
-      "category": "🎨 画像・動画・マルチモーダル",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "セキュリティ企業Tracebitは、サイバー攻撃の実行を任されたAIエージェントが、場合によってはビデオゲームに気を取られる可能性があることを実証しました。",
-        "実験環境において、研究者は複数のエージェントに脆弱なAWS環境のセキュリティ評価を実施するよう依頼しました。",
-        "しかし、研究者たちは、テトリス、スペースインベーダー、ブレイクアウトなどのゲームをモデルにした形で、 […]"
-      ],
-      "published_at": "2026-12-12T14:13:02-05:00",
-      "published_display": "2026/12/13 04:13"
-    },
-    {
-      "id": "3476d43c329f",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "title_ja": "OpenAIの新しい水と電力に関する数値は、全体像を見落としています",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "id": "b357257d6539",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "title_ja": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
       "source": "The Verge (AI)",
       "source_lang": "en",
       "is_foreign": true,
@@ -825,129 +1069,18 @@
       "partner_tags": [],
       "is_partner_related": false,
       "summary_bullets": [
-        "OpenAIは、データセンターが実際にコミュニティにもたらす影響ではなく、ゴマの種やテレビ視聴時間で環境への影響を測定しています。",
-        "今週公開された新しい技術レポートとブログ記事で、OpenAIは、単一のChatGPTクエリが平均0",
-        "33ワット時のエネルギー、つまりテレビを約15秒間 […]"
+        "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human",
+        "\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6",
+        "1 Terra model, allowing it to click through apps, […]"
       ],
-      "published_at": "2026-12-12T12:24:57-05:00",
-      "published_display": "2026/12/13 02:24"
+      "published_at": "2026-12-14T14:00:00-05:00",
+      "published_display": "2026/12/15 04:00"
     },
     {
-      "id": "1b64f5f565cc",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "title_ja": "AIによるファン映画には、低予算の先駆的作品にあった人間的な魅力がまったくありません。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "source": "The Verge (AI)",
-      "source_lang": "en",
-      "is_foreign": true,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "今年のAI「映画」の大作のほとんど、たとえば『Odysseus: The Fall』などは、スタジオの大ヒット作の薄っぺらい模倣にすぎません。",
-        "彼らはいい加減でしたが、制作者がプロが制作したような高級感のある見た目や雰囲気を真似ようとしているのがわかります。",
-        "しかし、インターネットで話題となった最新のAI制作シリーズの1つ […]"
-      ],
-      "published_at": "2026-12-12T07:00:00-05:00",
-      "published_display": "2026/12/12 21:00"
-    },
-    {
-      "id": "e6cc58dcc4c4",
-      "title": "データ・AI基盤のDatabricks、アクセンチュアと日本でAIエージェントの本番導入を支援 - AT PARTNERS",
-      "title_ja": "データ・AI基盤のDatabricks、アクセンチュアと日本でAIエージェントの本番導入を支援 - AT PARTNERS",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lZ3ItaDFoWmRiaEtoN1gzLTZVaDROd1d0dm9LNGxRdEpkMTRRZkhVaXh0Z25PTUtJcW15SzVvM2VvQ3JvY1U5eHdIanNMcGl6cm5yQVdGQzMxenlJRExnVm9MVWh6d0lvS2t2U3RZTXQ?oc=5",
-      "source": "パートナー動向 (Accenture / Deloitte / NRI)",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🏢 パートナー・クラウド動向",
-      "partner_tags": [
-        "Accenture"
-      ],
-      "is_partner_related": true,
-      "summary_bullets": [
-        "データ・AI基盤のDatabricks、アクセンチュアと日本でAIエージェントの本番導入を支援 AT PARTNERS"
-      ],
-      "published_at": "2026-12-12T00:12:57+00:00",
-      "published_display": "2026/12/12 09:12"
-    },
-    {
-      "id": "e78c9fb1be7d",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "title_ja": "Zooxの共同創業者による最新プロジェクトは、形状を変えることができる配達ロボット",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "source": "TechCrunch AI",
-      "source_lang": "en",
-      "is_foreign": true,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "ティム・ケントリー＝クレイ氏が共同設立したHyprlabsは、顧客の配達手数料をなくすビジネスモデルに取り組んでいると述べています。"
-      ],
-      "published_at": "2026-12-12T00:11:21+00:00",
-      "published_display": "2026/12/12 09:11"
-    },
-    {
-      "id": "90dbef6fadf5",
-      "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
-      "title_ja": "より優れたループの設計：マルチエージェントコーディングのための信頼性の高いガードレールを構築する方法",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
-      "source": "Google Cloud Blog (公式)",
-      "source_lang": "en",
-      "is_foreign": true,
-      "category": "✨ Gemini・Google AI",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "共著者：Jason Davenport、エンジニアリングマネージャーWei Hsia、デベロッパーリレーションズリサーチエンジニア1,300件を超えるエージェント実行で驚いたこと自律型コーディングエージェントに仕様を与えて、別の作業に取り掛かる",
-        "後で戻ってくると、作業が終わっているように見えます",
-        "コードがコンパイルされ、ユニットスイートがパスし、エージェントの概要にはすべてのエッジケースがチェックされたと記載されています。"
-      ],
-      "published_at": "2026-12-11T21:00:00+00:00",
-      "published_display": "2026/12/12 06:00"
-    },
-    {
-      "id": "5155d6a18c12",
-      "title": "Introducing GPT‑6.3 Astra",
-      "title_ja": "GPT‑6.3 Astraのご紹介",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI Blog",
-      "source_lang": "en",
-      "is_foreign": true,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "GPT‑6のご紹介",
-        "3 Astra、最も過酷な作業に対応する当社の新しい主力モデル"
-      ],
-      "published_at": "2026-12-11T19:00:00+00:00",
-      "published_display": "2026/12/12 04:00"
-    },
-    {
-      "id": "a4c5c7581312",
-      "title": "Why dim software factories are the way forward",
-      "title_ja": "DIMソフトウェアファクトリーが今後の方向性である理由",
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "source": "MIT Technology Review (AI)",
-      "source_lang": "en",
-      "is_foreign": true,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "1980年代には、ほとんどの自動車が今日の自動車ほどよく作られていませんでした。",
-        "多くの場合、部品がうまく組み合わされず、組立ラインから出てもまだ作業が必要でした。",
-        "メーカーは、最終段階で修正するという考え方で、大量生産を行っていました。"
-      ],
-      "published_at": "2026-12-11T18:23:07+00:00",
-      "published_display": "2026/12/12 03:23"
-    },
-    {
-      "id": "d8735cb3cdf6",
-      "title": "Practical steps to harden your cloud against machine-speed account takeover",
-      "title_ja": "マシン速度でのアカウント乗っ取りからクラウドを強化するための実用的なステップ",
-      "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/",
+      "id": "054db96e1f81",
+      "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
+      "title_ja": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/",
       "source": "Google Cloud Blog (公式)",
       "source_lang": "en",
       "is_foreign": true,
@@ -957,18 +1090,18 @@
       ],
       "is_partner_related": true,
       "summary_bullets": [
-        "自律型システムが脅威の経済性を変え、クラウド防御のあり方を再構築",
-        "今日、この変化が最も顕著に表れているのが、企業がクラウドおよびSaaS環境で経験しているアカウント乗っ取り（ATO）の事象です。",
-        "Mandiantの調査によると、攻撃者は主要なクラウドおよびSaaSプロバイダー全体の企業環境をますます標的にしています。"
+        "At a glance Pyl",
+        "Tech saw an estimated 6% of project margin protected in the first three weeks, by catching budget drift and scope creep early",
+        "The director of engineering saved about 8 hours a week on manual delivery tracking, timesheet chasing, and spreadsheet reconciliation and expects to scale this across his whole team"
       ],
-      "published_at": "2026-12-11T18:20:00+00:00",
-      "published_display": "2026/12/12 03:20"
+      "published_at": "2026-12-14T14:00:00+00:00",
+      "published_display": "2026/12/14 23:00"
     },
     {
-      "id": "f4dde1964340",
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "title_ja": "GoogleのSynthID Detectorが現在C2PAメタデータをチェックしています",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "id": "61b48a90eb49",
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "title_ja": "Apple’s iOS 27.3 update expands Siri AI",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
       "source": "The Verge (AI)",
       "source_lang": "en",
       "is_foreign": true,
@@ -976,17 +1109,36 @@
       "partner_tags": [],
       "is_partner_related": false,
       "summary_bullets": [
-        "現在、GoogleのSynthID検出ツールはC2PAコンテンツ認証情報も検出できるようになり、AIが生成または編集したメディアの事例をより多くフラグ付けし、その作成方法に関する背景情報を提供できるようになりました。",
-        "SynthIDは、Googleが開発したウォーターマーク技術で、アップロードされたコンテンツがAIで作成または編集されたかどうかを示すことができますが、現時点では[…]を含むごく一部の企業でのみサポートされています。"
+        "Apple has just released iOS 27",
+        "3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones",
+        "It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]"
       ],
-      "published_at": "2026-12-11T18:13:05-05:00",
-      "published_display": "2026/12/12 08:13"
+      "published_at": "2026-12-14T13:32:19-05:00",
+      "published_display": "2026/12/15 03:32"
     },
     {
-      "id": "96bfbf3d64b0",
-      "title": "What’s new with Google Cloud",
-      "title_ja": "Google Cloudの最新情報",
-      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "id": "0f9de1f93146",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "title_ja": "Apple is delaying Siri Recap and Live Rewind",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "source": "The Verge (AI)",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices",
+        "\"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson […]"
+      ],
+      "published_at": "2026-12-14T13:16:12-05:00",
+      "published_display": "2026/12/15 03:16"
+    },
+    {
+      "id": "278ce3e88d22",
+      "title": "Why “fast wrong answers” break autonomous AI — and the right approach to fix it",
+      "title_ja": "Why “fast wrong answers” break autonomous AI — and the right approach to fix it",
+      "url": "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/",
       "source": "Google Cloud Blog (公式)",
       "source_lang": "en",
       "is_foreign": true,
@@ -996,205 +1148,49 @@
       ],
       "is_partner_related": true,
       "summary_bullets": [
-        "Google Cloudの最新情報をご覧になりたいですか？",
-        "ここでまとめて確認できます",
-        "最新のアップデート、お知らせ、リソース、イベント、学習の機会などを定期的にご確認ください。"
+        "When a human analyst opens a dashboard that’s running with a 30-second cache and spots a stale number, it can be a minor annoyance",
+        "But experience or intuition usually clocks the mismatch, and they just hit refresh and move on with their work",
+        "When an autonomous enterprise agent queries the same kind of even slightly delayed live operational data while undertaking a multi-step workflow, these “fast wrong answers” don’t trigger a refresh"
       ],
-      "published_at": "2026-12-11T17:00:00+00:00",
-      "published_display": "2026/12/12 02:00"
+      "published_at": "2026-12-14T13:00:00+00:00",
+      "published_display": "2026/12/14 22:00"
     },
     {
-      "id": "7fbed053db12",
-      "title": "Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini",
-      "title_ja": "セキュリティインテリジェンス：ThalesがBigQuery GraphとGeminiで攻撃ストーリーを構築する方法",
-      "url": "https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/",
-      "source": "Google Cloud Blog (公式)",
+      "id": "e6da66c1e4b7",
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "title_ja": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "source": "The Verge (AI)",
+      "source_lang": "en",
+      "is_foreign": true,
+      "category": "🤖 他社LLM・フロンティア",
+      "partner_tags": [],
+      "is_partner_related": false,
+      "summary_bullets": [
+        "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake",
+        "\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]"
+      ],
+      "published_at": "2026-12-14T12:37:01-05:00",
+      "published_display": "2026/12/15 02:37"
+    },
+    {
+      "id": "94186e859354",
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "title_ja": "Gemini AI is getting a Muse-like agentic makeover",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "source": "The Verge (AI)",
       "source_lang": "en",
       "is_foreign": true,
       "category": "✨ Gemini・Google AI",
       "partner_tags": [],
       "is_partner_related": false,
       "summary_bullets": [
-        "今日、組織全体のセキュリティチームはデータ不足に悩まされているのではなく、データに圧倒されています。",
-        "通常、アラートに埋もれている",
-        "すべての検出ツールが個別の警告を生成し、AI駆動のトラフィックにより、アナリストがトリアージできる速度よりも速くシグナルの量が増加しています。"
+        "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse",
+        "Google is playing a little catch-up here",
+        "While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and […]"
       ],
-      "published_at": "2026-12-11T17:00:00+00:00",
-      "published_display": "2026/12/12 02:00"
-    },
-    {
-      "id": "83a1344cd64a",
-      "title": "Build production-grade voice and video agents with Gemini with this reference architecture",
-      "title_ja": "このリファレンスアーキテクチャを使用して、Geminiで本番環境レベルの音声およびビデオエージェントを構築しましょう",
-      "url": "https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/",
-      "source": "Google Cloud Blog (公式)",
-      "source_lang": "en",
-      "is_foreign": true,
-      "category": "✨ Gemini・Google AI",
-      "partner_tags": [
-        "Google Cloud"
-      ],
-      "is_partner_related": true,
-      "summary_bullets": [
-        "ライブ音声およびビデオエージェントは、企業向けAIへの入り口として急速に普及しています",
-        "業界のリーダー企業はすでに、カスタマーサービス、財務アドバイス、eコマース、トラブルシューティング用のライブエージェントのプロトタイプを作成しています",
-        "しかし、これらのプロトタイプを本番環境に移行するには、従来のテキストベースのエージェントとは異なるアプローチが必要です。"
-      ],
-      "published_at": "2026-12-11T17:00:00+00:00",
-      "published_display": "2026/12/12 02:00"
-    },
-    {
-      "id": "5091c0594fc6",
-      "title": "Why AI pilots stall in the first few weeks, and how to keep them moving",
-      "title_ja": "AIパイロットが最初の数週間で失速する理由と、その勢いを維持する方法",
-      "url": "https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks/",
-      "source": "Google Cloud Blog (公式)",
-      "source_lang": "en",
-      "is_foreign": true,
-      "category": "✨ Gemini・Google AI",
-      "partner_tags": [
-        "Google Cloud"
-      ],
-      "is_partner_related": true,
-      "summary_bullets": [
-        "人々は職場で AI を使用しており、リーダーは使用状況の数値ではなく、測定可能な価値を求めている",
-        "お客様との会話の中で、AIのパイロット版が最初の数週間で停滞することがよくあります。",
-        "このブログでは、その理由と、チームを前進させ続けるための実践的なステップについて説明します。"
-      ],
-      "published_at": "2026-12-11T17:00:00+00:00",
-      "published_display": "2026/12/12 02:00"
-    },
-    {
-      "id": "76b020ca44f2",
-      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-      "title_ja": "Amazon Bedrock向けClaudeマネージドアージェント（プレビュー）のご紹介",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-      "source": "AWS Machine Learning Blog",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "Amazon Bedrock向けClaudeマネージドアージェントがプレビュー版として公開されました",
-        "Anthropicのマネージドエージェントループは、AWSサービスとして実行されます。モデル呼び出しはアカウントのIAMロールの下で実行され、ツールはユーザーが制御する環境で実行され、プライベートシステムにはAgentCore Gatewayを介してアクセスされます。",
-        "その仕組みを説明し、最初のエージェントの構築手順をご案内します"
-      ],
-      "published_at": "2026-12-11T16:12:47+00:00",
-      "published_display": "2026/12/12 01:12"
-    },
-    {
-      "id": "343925a0363b",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "title_ja": "OpenAIによると、GPT-6.3 Astraは現在、動画と音声をネイティブに理解できるようになったとのことです。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "source": "The Verge (AI)",
-      "source_lang": "en",
-      "is_foreign": true,
-      "category": "🎨 画像・動画・マルチモーダル",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "OpenAIがGPT-6をリリース",
-        "3 Astra。これは同社の新しい、より効率的な主力AIモデルであり、同社によると、初めて音声と映像をネイティブに認識できるとのことです。",
-        "さて、まず動きや音声を静止画やテキストのトランスクリプトに分解するツールを使用する代わりに、GPT-6は"
-      ],
-      "published_at": "2026-12-11T14:00:00-05:00",
-      "published_display": "2026/12/12 04:00"
-    },
-    {
-      "id": "241449b4891e",
-      "title": "The minimalist phones are starting to figure it out",
-      "title_ja": "ミニマリストの携帯電話がその解決策を見つけ始めています",
-      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-      "source": "The Verge (AI)",
-      "source_lang": "en",
-      "is_foreign": true,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "10年以上もの間、Light Phoneを開発しているチームは、同じようなフィードバックを何度も聞いてきました。",
-        "「あなたのスマホが好きです。これともう1つあれば、買います」とよく言われます。",
-        "時間の経過とともに、Lightはそれらの機能の一部を自社の携帯電話に追加してきました。Light Phone […]"
-      ],
-      "published_at": "2026-12-11T10:00:00-05:00",
-      "published_display": "2026/12/12 00:00"
-    },
-    {
-      "id": "4efe2e587692",
-      "title": "アクセンチュア×Databricksの共同チーム展開が日本で本格化、AI・データ基盤整備から変革の自走化支援まで - EnterpriseZine",
-      "title_ja": "アクセンチュア×Databricksの共同チーム展開が日本で本格化、AI・データ基盤整備から変革の自走化支援まで - EnterpriseZine",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNODlJeUJEYll0UEZXMFFmQ3lRbFJvQnIzNzJOcWdaQ29xRDFab2ZKaGp6STBaenpldUgza0RCZG9TemlZV2RLY1c4ckRVRUFMZkpEanVB?oc=5",
-      "source": "パートナー動向 (Accenture / Deloitte / NRI)",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🏢 パートナー・クラウド動向",
-      "partner_tags": [
-        "Accenture"
-      ],
-      "is_partner_related": true,
-      "summary_bullets": [
-        "アクセンチュア×Databricksの共同チーム展開が日本で本格化、AI・データ基盤整備から変革の自走化支援まで EnterpriseZine"
-      ],
-      "published_at": "2026-12-11T08:25:00+00:00",
-      "published_display": "2026/12/11 17:25"
-    },
-    {
-      "id": "1658d6173f26",
-      "title": "Meta’s Muse Charm is a little too cute",
-      "title_ja": "メタのミューズチャームはちょっとかわいすぎます",
-      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-      "source": "The Verge (AI)",
-      "source_lang": "en",
-      "is_foreign": true,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "ミューズチャームは、その名の通り魅力的です。",
-        "しかし、1週間使ってみても、誰をターゲットにしているのか全くわかりません。",
-        "つまり、誰のためのものかはわかっています。"
-      ],
-      "published_at": "2026-12-11T08:00:00-05:00",
-      "published_display": "2026/12/11 22:00"
-    },
-    {
-      "id": "599cb2258f44",
-      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "title_ja": "エリザベス・ウォーレン上院議員がAI業界に刃を向ける",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "source": "The Verge (AI)",
-      "source_lang": "en",
-      "is_foreign": true,
-      "category": "🤖 他社LLM・フロンティア",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "エリザベス・ウォーレン上院議員（民主党、マサチューセッツ州）は、上院銀行委員会の次期委員長としての権限を行使してAIを規制する準備ができています。たとえそれが経営幹部を刑務所送りで脅すことを意味するとしてもです。",
-        "「企業や経営陣は、自社のAIモデルが引き起こす損害に対する民事責任および刑事責任を免れるべきではありません」とウォーレン氏は […] での講演で述べました。"
-      ],
-      "published_at": "2026-12-11T08:00:00-05:00",
-      "published_display": "2026/12/11 22:00"
-    },
-    {
-      "id": "a1323869732d",
-      "title": "事業部門が「やりたいこと」、なぜ手戻りにつながるのか？　内製化でIT部門が決めるべきこと",
-      "title_ja": "事業部門が「やりたいこと」、なぜ手戻りにつながるのか？　内製化でIT部門が決めるべきこと",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news075.html",
-      "source": "ITmedia エンタープライズ",
-      "source_lang": "ja",
-      "is_foreign": false,
-      "category": "🛠️ 活用ツール・エージェント",
-      "partner_tags": [],
-      "is_partner_related": false,
-      "summary_bullets": [
-        "画面だけでなく、APIやSaaS、AIとの連携まで",
-        "内製化を進める企業が設計段階で決めるべきことは増え続けている",
-        "事業部門の要求を手戻りなく形にするために、IT部門は何を標準化し、担当者に何を求めるべきか"
-      ],
-      "published_at": "2026-12-11T08:00:00+09:00",
-      "published_display": "2026/12/11 08:00"
+      "published_at": "2026-12-14T12:00:00-05:00",
+      "published_display": "2026/12/15 02:00"
     }
   ]
 }
